@@ -1,0 +1,14 @@
+# Real finance data never goes to GitHub.
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+DATA/
+HASIL/
+*.xlsx
+*.xls
+*.zip
+~$*
+.claude/
